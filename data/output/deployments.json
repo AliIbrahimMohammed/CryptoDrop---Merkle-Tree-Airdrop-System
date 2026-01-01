@@ -1,0 +1,8 @@
+{
+  "network": "hardhat",
+  "testToken": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "merkleAirdrop": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+  "merkleRoot": "0x14546bb66dd4d82d740b51f1cbcc9a97dd08460b459589cb17c4f72a8824db2d",
+  "deployer": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+  "timestamp": "2026-01-01T15:56:25.105Z"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "merkalroot",
+  "version": "1.0.0",
+  "type": "module",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.0.6",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.1",
+    "@types/node": "^22.19.3",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "hardhat": "^3.1.2",
+    "typescript": "~5.8.0",
+    "viem": "^2.43.4"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0",
+    "merkletreejs": "^0.4.0",
+    "keccak256": "^1.0.6"
+  }
+}
